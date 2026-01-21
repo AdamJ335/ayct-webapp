@@ -1,0 +1,27 @@
+<div class="event-swiper-container">
+  @if (currentEvent) {
+  <div
+    class="event-card"
+    (panstart)="onPanStart($event)"
+    (pan)="onPan($event)"
+    (panend)="onPanEnd($event)"
+    [style.transform]="'translateX(' + translateX + 'px) rotate(' + rotate + 'deg)'"
+  >
+    <img [src]="currentEvent.imageUrl" alt="Event Image" class="event-image" />
+    <div class="event-details">
+      <h2>{{ currentEvent.name }}</h2>
+      <p class="event-date">{{ currentEvent.date }}</p>
+      <p class="event-description">{{ currentEvent.description }}</p>
+    </div>
+    <div class="actions">
+      <button class="swipe-button left" (click)="swipeLeft()">Nope</button>
+      <button class="swipe-button right" (click)="swipeRight()">Attend</button>
+    </div>
+  </div>
+  } @else {
+  <div class="no-events">
+    <h2>No more events for now!</h2>
+    <p>Check back later for new events.</p>
+  </div>
+  }
+</div>

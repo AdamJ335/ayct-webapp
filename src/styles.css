@@ -1,1 +1,15 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+  --mana-yellow: #FFD372;
+  --mana-orange-red: #F15B42;
+  --mana-pink: #F49CC4;
+  --mana-dark-blue: #2C3D73;
+  --mana-light-blue: #7CAADC;
+  --mana-green: #3F8F6B;
+  --mana-light-green: #8FD1A8;
+}
+
+body {
+  font-family: 'Funnel Display', cursive;
+  background-color: var(--mana-light-blue)
+}
